@@ -81,7 +81,7 @@ status_placeholder = st.empty()
 
 # 4. Webcam Loop
 if run_camera:
-    cap = webrtc_streamer
+    cap = cv2.VideoCapture(0)
     if not cap.isOpened():
         status_placeholder.error("Could not access the webcam. Check camera permissions.")
     else:
